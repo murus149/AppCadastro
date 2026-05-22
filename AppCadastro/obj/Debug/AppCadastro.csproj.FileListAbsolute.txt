@@ -1,0 +1,14 @@
+C:\AulaLucas(Murilo)\AppCadastro\obj\Debug\AppCadastro.csproj.AssemblyReference.cache
+C:\AulaLucas(Murilo)\AppCadastro\obj\Debug\AppCadastro.Form1.resources
+C:\AulaLucas(Murilo)\AppCadastro\obj\Debug\AppCadastro.Properties.Resources.resources
+C:\AulaLucas(Murilo)\AppCadastro\obj\Debug\AppCadastro.csproj.GenerateResource.cache
+C:\AulaLucas(Murilo)\AppCadastro\obj\Debug\AppCadastro.csproj.CoreCompileInputs.cache
+C:\AulaLucas(Murilo)\AppCadastro\bin\Debug\AppCadastro.exe.config
+C:\AulaLucas(Murilo)\AppCadastro\bin\Debug\AppCadastro.exe
+C:\AulaLucas(Murilo)\AppCadastro\bin\Debug\AppCadastro.pdb
+C:\AulaLucas(Murilo)\AppCadastro\obj\Debug\AppCadastro.exe
+C:\AulaLucas(Murilo)\AppCadastro\obj\Debug\AppCadastro.pdb
+C:\AulaLucas(Murilo)\AppCadastro\obj\Debug\AppCadastro.frmMovimentacao.resources
+C:\AulaLucas(Murilo)\AppCadastro\obj\Debug\AppCadastro.frmManipulaArquivo.resources
+C:\AulaLucas(Murilo)\AppCadastro\obj\Debug\AppCadastro.frmCadCliente.resources
+C:\AulaLucas(Murilo)\AppCadastro\obj\Debug\AppCadastro.frmConfiguracoes.resources
